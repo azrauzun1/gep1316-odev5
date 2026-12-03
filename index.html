@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Azra | Kişisel Tanıtım Sayfası</title>
     <link rel="stylesheet" href="style.css?v=6">
-    <script src="script.js?v=6-form1" defer></script>
+    <script src="script.js?v=6-kart1" defer></script>
 </head>
 <body>
     <header>
@@ -36,6 +36,15 @@
                 <li>Bilişsel Davranışçı Terapi</li>
                 <li>Psikolojide Dijital Uygulamalar</li>
             </ul>
+
+            <article class="card" aria-labelledby="kart-basligi">
+                <h3 id="kart-basligi">Psikoloji Bilgi Kartı</h3>
+                <div aria-live="polite" aria-atomic="true">
+                    <h4 id="kavram-adi">Duygu düzenleme</h4>
+                    <p id="kavram-aciklamasi">Duygularımızı fark etme ve onları nasıl ifade edeceğimizi duruma göre ayarlama sürecidir.</p>
+                </div>
+                <button type="button" id="sonraki-kavram">Sonraki kavram</button>
+            </article>
         </section>
 
         <section id="projeler">
@@ -52,7 +61,6 @@
         <section id="iletisim">
             <h2>İletişim</h2>
             <p>Bu form eğitim amaçlıdır. Yazdığınız bilgiler kaydedilmez veya gönderilmez. Denemek için örnek bilgiler kullanabilirsiniz.</p>
-
             <form id="iletisim-formu" novalidate>
                 <label for="ad">Adınız</label>
                 <input type="text" id="ad" required>
