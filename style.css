@@ -1,4 +1,3 @@
-
 * {
     box-sizing: border-box;
 }
@@ -12,7 +11,7 @@ body {
 }
 
 header {
- background: linear-gradient(135deg, #24304a, #655184);
+    background: linear-gradient(135deg, #24304a, #655184);
     color: white;
     text-align: center;
     padding: 35px 20px;
@@ -71,7 +70,7 @@ img {
     background-color: #eee5f7;
     padding: 20px;
     border-radius: 16px;
-box-shadow: 0 4px 12px rgba(36, 48, 74, 0.12);
+    box-shadow: 0 4px 12px rgba(36, 48, 74, 0.12);
     flex: 1;
 }
 
@@ -89,7 +88,8 @@ label {
     font-weight: bold;
 }
 
-input, textarea {
+input,
+textarea {
     width: 100%;
     padding: 10px;
     border: 1px solid #777;
@@ -107,13 +107,25 @@ button {
     cursor: pointer;
 }
 
+#tema-dugmesi {
+    margin-top: 16px;
+    padding: 8px 16px;
+    border: 2px solid white;
+}
+
+#tema-dugmesi[aria-pressed="true"] {
+    background-color: #eee5f7;
+    color: #24304a;
+    font-weight: bold;
+}
+
 a:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 button:focus-visible {
     outline: 3px solid #ffffff;
-outline-offset: 2px;
-box-shadow: 0 0 0 6px #24304a;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 6px #24304a;
 }
 
 footer {
@@ -123,12 +135,48 @@ footer {
     padding: 20px;
 }
 
+body.karanlik-mod {
+    color-scheme: dark;
+    background-color: #141824;
+    color: #f5f1fa;
+}
+
+.karanlik-mod section {
+    background-color: #202637;
+}
+
+.karanlik-mod h2 {
+    color: #f5f1fa;
+    border-bottom-color: #aa94c2;
+}
+
+.karanlik-mod .card {
+    background-color: #30384e;
+}
+
+.karanlik-mod .card a {
+    color: #e3cfff;
+}
+
+.karanlik-mod input,
+.karanlik-mod textarea {
+    background-color: #171c29;
+    color: #f5f1fa;
+    border-color: #a99bbd;
+}
+
+.karanlik-mod form button {
+    background-color: #d9c8ee;
+    color: #202637;
+}
+
 @media (max-width: 600px) {
     nav {
-      flex-direction: row;
-      align-items: center;
-      gap: 12px;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
     }
+
     .cards {
         flex-direction: column;
     }
