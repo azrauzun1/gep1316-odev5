@@ -68,7 +68,8 @@ const kavramlar = [
 ];
 
 let kavramSirasi = 0;
-
+// Önce duygu düzenleme geliyor. Düğmeye bastıkça empati ve seçici dikkat geliyor,
+// sonra kart başa dönüyor.
 function sonrakiKavramiGoster() {
     kavramSirasi += 1;
 
