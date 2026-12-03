@@ -20,6 +20,8 @@ const epostaAlani = document.getElementById("eposta");
 const mesajAlani = document.getElementById("mesaj");
 const formDurumu = document.getElementById("form-durumu");
 
+// Gönder’e bastığımda form, boş alan bırakıp bırakmadığımı ve e-postayı doğru biçimde yazıp yazmadığımı kontrol ediyor.
+// Bir hata varsa uyarı veriyor. Bilgiler uygunsa onları göndermeden onay mesajı gösteriyor.
 function formuDogrula(olay) {
     olay.preventDefault();
 
@@ -45,3 +47,38 @@ function formuDogrula(olay) {
 }
 
 form.addEventListener("submit", formuDogrula);
+
+const kavramAdi = document.getElementById("kavram-adi");
+const kavramAciklamasi = document.getElementById("kavram-aciklamasi");
+const sonrakiDugmesi = document.getElementById("sonraki-kavram");
+
+const kavramlar = [
+    {
+        ad: kavramAdi.textContent,
+        aciklama: kavramAciklamasi.textContent
+    },
+    {
+        ad: "Empati",
+        aciklama: "Bir kişinin yaşadıklarını onun bakış açısından anlamaya çalışmaktır."
+    },
+    {
+        ad: "Seçici dikkat",
+        aciklama: "Birden fazla uyaran arasından belirli birine odaklanmaktır. Örneğin kalabalıkta arkadaşımızın sesini takip ederken seçici dikkatimizi kullanırız."
+    }
+];
+
+let kavramSirasi = 0;
+
+function sonrakiKavramiGoster() {
+    kavramSirasi += 1;
+
+    if (kavramSirasi === kavramlar.length) {
+        kavramSirasi = 0;
+    }
+
+    const kavram = kavramlar[kavramSirasi];
+    kavramAdi.textContent = kavram.ad;
+    kavramAciklamasi.textContent = kavram.aciklama;
+}
+
+sonrakiDugmesi.addEventListener("click", sonrakiKavramiGoster);
